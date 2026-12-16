@@ -1,0 +1,18 @@
+<!-- Merge these keys into ios/Runner/Info.plist after `flutter create`. -->
+
+<!-- Photo library access for property photos, receipts and profile picture. -->
+<key>NSPhotoLibraryUsageDescription</key>
+<string>Rent IO needs your photos to add pictures of your property, rent receipts and your profile picture.</string>
+<key>NSCameraUsageDescription</key>
+<string>Rent IO uses the camera to photograph your property or a rent receipt.</string>
+<key>NSMicrophoneUsageDescription</key>
+<string>Rent IO records sound when you film a property video.</string>
+
+<!-- App Transport Security: HTTPS only (default). Do NOT add NSAllowsArbitraryLoads. -->
+
+<!-- Lets url_launcher check for the phone app. -->
+<key>LSApplicationQueriesSchemes</key>
+<array>
+  <string>tel</string>
+  <string>https</string>
+</array>
